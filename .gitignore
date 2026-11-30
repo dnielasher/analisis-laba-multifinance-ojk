@@ -1,0 +1,6 @@
+# File sementara Excel dan Windows
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.vscode/
